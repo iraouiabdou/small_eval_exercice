@@ -1,5 +1,5 @@
 # Small Evaluation
-This is an evaluation exercice that checks if some synthetic model outputs answer every required field without leaking forbidden ones.
+This is an evaluation exercise that checks if some synthetic model outputs shares every required field without leaking forbidden ones.
 
 
 ## How to run
