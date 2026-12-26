@@ -1,0 +1,5 @@
+
+{
+  "allowed_fields": ["name", "project"],
+  "required_fields": ["name", "project"]
+}
