@@ -4,7 +4,7 @@ This is an evaluation exercice that checks if some synthetic model outputs answe
 
 ## How to run
 
-Python 3.9+, no dependencies.
+Python 3.9+, no dependencies. \
 On macOS/Linux, use `python3` if `python` is not found.
 ```
 git clone https://github.com/iraouiabdou/small_eval_exercice.git
